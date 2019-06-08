@@ -1,7 +1,6 @@
 Welcome to the test wiki!
 
-`main() {`
-     `if(hello) {`
-         `test2`
-     `}`
- `}`
+> a
+>   b
+>   b
+> 
